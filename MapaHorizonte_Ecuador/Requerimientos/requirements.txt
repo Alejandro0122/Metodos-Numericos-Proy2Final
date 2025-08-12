@@ -1,0 +1,6 @@
+numpy==1.23.5  # Para cálculos matriciales y manejo de datos geográficos
+matplotlib==3.6.0  # Visualización de mapas y gráficos 3D
+scipy==1.9.3  # Filtros gaussianos y operaciones avanzadas (ej: scipy.ndimage.gaussian_filter)
+PyQt5==5.15.7  # Interfaz gráfica (SelectorHopq)
+pyproj==3.4.0  # Transformaciones de coordenadas geográficas
+googlemaps==4.10.0  # API de Google Maps
